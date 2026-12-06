@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Samuel Ankrah</title>
+  <meta name="description" content="Samuel Ankrah's web design portfolio: the pages he built and what he learned.">
+  <link rel="icon" href="images/profile.svg" type="image/svg+xml">
+  <!-- Fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <!-- My external stylesheet (same one used on every page) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Accessibility: lets keyboard users jump past the header and menu -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== 1. HEADER ===== -->
+  <header>
+    <h1>Projects</h1>
+    <p>My portfolio: what I built and what I learned</p>
+  </header>
+
+  <!-- ===== 2. NAVIGATION (same on every page) ===== -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="current" aria-current="page">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- "wide" lets this page use the full 1120px so three cards fit in a row -->
+  <div class="content single wide">
+
+    <!-- ===== 3. MAIN CONTENT AREA ===== -->
+    <main id="main">
+
+      <section class="intro">
+        <h2>My Work</h2>
+        <p>This website is my main web design project. Every page was built with HTML and styled with one shared stylesheet, so the whole site looks and feels the same. Each card below shows one part of the site, the skills I used to build it, and what I learned along the way.</p>
+      </section>
+
+      <!-- Project 8 Modern Challenge: the cards are laid out with CSS Grid (.projects in style.css) -->
+      <div class="projects">
+
+        <!-- ---------- Card 1 ---------- -->
+        <article class="card">
+          <img src="images/projects/home.png" alt="Screenshot of the Home page with the main content on the left and a sidebar on the right">
+          <div class="card-body">
+            <span class="label">Layout</span>
+            <h3>Home Page</h3>
+            <p>The front page of my site. It welcomes visitors, introduces my two interests, and has a sidebar with quick facts about me.</p>
+            <p class="learned"><strong>What I learned:</strong> How to put two columns side by side with Flexbox, and how margin, padding, and width work together in the box model.</p>
+            <ul class="tags">
+              <li>HTML5 structure</li>
+              <li>Flexbox</li>
+              <li>Box model</li>
+            </ul>
+            <p class="card-link"><a href="index.html">View the Home page</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 2 ---------- -->
+        <article class="card">
+          <img src="images/projects/basketball.png" alt="Screenshot of the Basketball page showing my basketball journey as a numbered list">
+          <div class="card-body">
+            <span class="label">Topic page</span>
+            <h3>Basketball</h3>
+            <p>My basketball journey, why Kevin Durant is my favorite player, and a simple guide to the five positions on the court.</p>
+            <p class="learned"><strong>What I learned:</strong> When to use an ordered list, an unordered list, or a description list, and how to link to other websites.</p>
+            <ul class="tags">
+              <li>Ordered lists</li>
+              <li>Description lists</li>
+              <li>External links</li>
+            </ul>
+            <p class="card-link"><a href="basketball.html">View the Basketball page</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 3 ---------- -->
+        <article class="card">
+          <img src="images/projects/streetwear.png" alt="Screenshot of the Streetwear page listing the pieces I love">
+          <div class="card-body">
+            <span class="label">Topic page</span>
+            <h3>Streetwear</h3>
+            <p>The streetwear pieces and sneakers I love, plus my tips for putting an outfit together.</p>
+            <p class="learned"><strong>What I learned:</strong> How to use strong and em to add meaning to text, and how to link my own pages together so visitors can move around the site.</p>
+            <ul class="tags">
+              <li>Text formatting</li>
+              <li>Internal links</li>
+              <li>Lists</li>
+            </ul>
+            <p class="card-link"><a href="streetwear.html">View the Streetwear page</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 4 ---------- -->
+        <article class="card">
+          <img src="images/projects/about.png" alt="Screenshot of the About page with my biography and a round profile image">
+          <div class="card-body">
+            <span class="label">Project 6</span>
+            <h3>About Page</h3>
+            <p>A page about me with my biography, education, interests, skills, and a profile image.</p>
+            <p class="learned"><strong>What I learned:</strong> How to add an image with useful alt text, and how to reuse one stylesheet and navigation bar so a new page matches the rest of the site.</p>
+            <ul class="tags">
+              <li>Images &amp; alt text</li>
+              <li>Figure &amp; caption</li>
+              <li>Shared CSS</li>
+            </ul>
+            <p class="card-link"><a href="about.html">View the About page</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 5 ---------- -->
+        <article class="card">
+          <img src="images/projects/mobile.png" alt="Screenshot of the Home page on a phone screen, with the sidebar stacked under the main content">
+          <div class="card-body">
+            <span class="label">Project 7</span>
+            <h3>Responsive Design</h3>
+            <p>I made the whole site work on tablets and phones. The sidebar moves under the main content, and the text and spacing get smaller on narrow screens.</p>
+            <p class="learned"><strong>What I learned:</strong> How the viewport meta tag and media queries change a layout at different screen widths, and how to keep images from overflowing.</p>
+            <ul class="tags">
+              <li>Media queries</li>
+              <li>Viewport meta tag</li>
+              <li>Flexible images</li>
+            </ul>
+            <p class="card-link"><a href="index.html">Try it: make your browser window narrow</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 6 ---------- -->
+        <article class="card">
+          <img src="images/projects/table.png" alt="Screenshot of the skills table on the About page, with a court-blue heading row and striped rows">
+          <div class="card-body">
+            <span class="label">Project 9</span>
+            <h3>Skills Table</h3>
+            <p>A table on my About page that lists each web design skill, where I used it, and how confident I feel with it.</p>
+            <p class="learned"><strong>What I learned:</strong> How to use caption, thead, th, and scope so a table makes sense to everyone, and how to turn each row into a small box on a phone.</p>
+            <ul class="tags">
+              <li>HTML tables</li>
+              <li>Accessibility</li>
+              <li>Responsive tables</li>
+            </ul>
+            <p class="card-link"><a href="about.html">View the skills table</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 7 ---------- -->
+        <article class="card">
+          <img src="images/projects/contact.png" alt="Screenshot of the Contact page with the contact form and a sidebar for emailing me directly">
+          <div class="card-body">
+            <span class="label">Project 10</span>
+            <h3>Contact Form</h3>
+            <p>A contact page where visitors can send me a question, a basketball recommendation, or a streetwear idea.</p>
+            <p class="learned"><strong>What I learned:</strong> How to connect every label to its box, use an email field and a drop-down menu, and make fields required.</p>
+            <ul class="tags">
+              <li>Forms</li>
+              <li>Labels</li>
+              <li>Input types</li>
+            </ul>
+            <p class="card-link"><a href="contact.html">View the Contact page</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 8 ---------- -->
+        <article class="card">
+          <img src="images/projects/polish.png" alt="Screenshot of the Projects page showing rounded project cards under the sticky navigation bar">
+          <div class="card-body">
+            <span class="label">Project 12</span>
+            <h3>Modern Polish</h3>
+            <p>Small finishing touches across the whole site: smooth hover effects, rounded cards with soft shadows, and a menu that stays at the top while you scroll.</p>
+            <p class="learned"><strong>What I learned:</strong> How CSS transitions and position: sticky work, and how to turn off motion for visitors who prefer less of it.</p>
+            <ul class="tags">
+              <li>Transitions</li>
+              <li>Sticky nav</li>
+              <li>Reduced motion</li>
+            </ul>
+            <p class="card-link"><a href="#main">Try it: hover over these cards</a></p>
+          </div>
+        </article>
+
+        <!-- ---------- Card 9 (future idea) ---------- -->
+        <article class="card future">
+          <div class="card-placeholder" aria-hidden="true">Coming soon</div>
+          <div class="card-body">
+            <span class="label">Future idea</span>
+            <h3>Sneaker Gallery</h3>
+            <p>A photo gallery of my favorite sneakers, starting with the Off-White Dunks in electric green, with a short note about each pair.</p>
+            <p class="learned"><strong>What I want to learn:</strong> How to build an image gallery with CSS Grid and make the photos look sharp on every screen size.</p>
+            <ul class="tags">
+              <li>CSS Grid</li>
+              <li>Image gallery</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- ===== 5. FOOTER ===== -->
+  <footer>
+    <p>Copyright &copy; 2026 Samuel Ankrah</p>
+    <p><a href="mailto:ankrahs1@student.wpunj.edu">ankrahs1@student.wpunj.edu</a></p>
+  </footer>
+
+</body>
+</html>
