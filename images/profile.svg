@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Samuel Ankrah profile graphic</title>
+  <!-- court-blue background -->
+  <rect width="400" height="400" fill="#1F3A5F"/>
+  <!-- court lines -->
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#2C4D78" stroke-width="6"/>
+  <line x1="0" y1="200" x2="400" y2="200" stroke="#2C4D78" stroke-width="6"/>
+  <!-- basketball -->
+  <circle cx="200" cy="200" r="110" fill="#E0671B"/>
+  <path d="M90 200 H310 M200 90 V310" stroke="#16293F" stroke-width="6" fill="none"/>
+  <path d="M122 122 Q170 200 122 278 M278 122 Q230 200 278 278" stroke="#16293F" stroke-width="6" fill="none"/>
+  <circle cx="200" cy="200" r="110" fill="none" stroke="#16293F" stroke-width="6"/>
+  <!-- initials -->
+  <circle cx="200" cy="200" r="52" fill="#FFFFFF"/>
+  <text x="200" y="218" text-anchor="middle" font-family="Oswald, Impact, Arial Narrow, sans-serif" font-size="50" font-weight="700" fill="#1F3A5F">SA</text>
+</svg>
